@@ -7,7 +7,7 @@ geometric optimization capabilities with an intuitive graphical user interface.
 ## Overview
 
 The Helmholtz Coil Optimization Suite is designed to help engineers and researchers 
-ptimize Helmholtz coil configurations for maximum magnetic field strength while 
+optimize Helmholtz coil configurations for maximum magnetic field strength while 
 respecting practical constraints such as weight limits, power consumption, and 
 geometric constraints.
 
